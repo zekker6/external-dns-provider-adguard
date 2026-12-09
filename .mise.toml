@@ -2,4 +2,4 @@
 act = "0.2.99"
 goreleaser = "2.20.5"
 task = "3.55.0"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
